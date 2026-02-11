@@ -1,0 +1,45 @@
+# === Global ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# === Flutter (jalapao_monitor) ===
+jalapao_monitor/.dart_tool/
+jalapao_monitor/.flutter-plugins
+jalapao_monitor/.flutter-plugins-dependencies
+jalapao_monitor/build/
+jalapao_monitor/android/.gradle
+jalapao_monitor/android/app/src/main/assets/
+jalapao_monitor/ios/Flutter/App.framework
+jalapao_monitor/ios/Flutter/Flutter.framework
+jalapao_monitor/ios/ServiceDefinitions.json
+jalapao_monitor/ios/Runner/GeneratedPluginRegistrant.*
+
+# === Node/Next.js (jalapao_monitor_hub) ===
+jalapao_monitor_hub/node_modules/
+jalapao_monitor_hub/.next/
+jalapao_monitor_hub/out/
+jalapao_monitor_hub/build/
+jalapao_monitor_hub/.pnp
+jalapao_monitor_hub/.pnp.js
+jalapao_monitor_hub/coverage/
+
+# === Security & Local Config ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+*.cert
+jalapao_monitor_hub/.env
+
+# === Ignore other scratch files (keep repo clean) ===
+# Whitelist only our project folders
+/*
+!/jalapao_monitor/
+!/jalapao_monitor_hub/
+!/.gitignore
+!/README.md
